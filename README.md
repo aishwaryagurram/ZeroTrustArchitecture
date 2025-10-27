@@ -103,42 +103,6 @@ IDS/IPS Framework (Snort or Suricata)
 
 ---
 
-🔁 Workflow Diagram
-
-┌────────────────────┐
-│     User Login     │
-└─────────┬──────────┘
-          │
-          ▼
-┌─────────────────────────┐
-│ Authentication Module    │
-│ (Verify user identity)   │
-└─────────┬───────────────┘
-          │
-  Valid User? ── No ──► Access Denied
-          │
-         Yes
-          ▼
-┌─────────────────────────┐
-│ Encryption Module        │
-│ (Encrypt data & traffic) │
-└─────────┬───────────────┘
-          │
-          ▼
-┌─────────────────────────┐
-│ Monitoring Module        │
-│ (Track user activity &   │
-│ detect suspicious behavior) │
-└─────────┬───────────────┘
-          │
-          ▼
-┌─────────────────────────┐
-│ Secure Access Granted    │
-│ (Data shared safely)     │
-└─────────────────────────┘
-
-
----
 
 📂 Project Directory Structure
 
